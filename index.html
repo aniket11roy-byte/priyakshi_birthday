@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Priyakshi (Shonaaa)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Multi-step Overlay -->
+  <div id="multi-step-overlay" class="overlay">
+    <!-- Step 1 -->
+    <div class="step" id="step-1">
+      <h1>Are you ready?</h1>
+      <div class="buttons">
+        <button id="btn-ready-yes" class="btn btn-yes">Yes</button>
+        <button id="btn-ready-no" class="btn btn-no">No</button>
+      </div>
+    </div>
+    <!-- Step 2 -->
+    <div class="step hidden" id="step-2">
+      <h1>Turn on the light</h1>
+      <button id="btn-light-on" class="btn btn-yes">Turn On</button>
+    </div>
+    <!-- Step 3 -->
+    <div class="step hidden" id="step-3">
+      <h1>Would you like to listen to a song?</h1>
+      <div class="buttons">
+        <button id="btn-music-yes" class="btn btn-yes">Yes</button>
+        <button id="btn-music-no" class="btn btn-no">No</button>
+      </div>
+    </div>
+    <!-- Goodbye on No -->
+    <div class="step hidden" id="step-no">
+      <h2>That's okay! Come back anytime. 💖</h2>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content" class="hidden">
+    <div class="background-glow"></div>
+    <div class="heart-bg"></div>
+
+    <header>
+      <h1>
+        Priyakshi (Shonaaa) 💖
+      </h1>
+      <p class="birthday-message">
+        Happy Birthday, my love! On your special day, I want to shower you with all my love and warm wishes.<br>
+        You light up my life in ways words can't describe.<br>
+        Here's to many more beautiful memories together.
+      </p>
+    </header>
+
+    <section class="music-player-section hidden" id="music-section">
+      <button id="music-toggle" class="music-btn" title="Play/Pause">
+        <span id="music-icon">▶️</span>
+        <span class="music-title">Your Birthday Song</span>
+      </button>
+      <audio
+        id="romantic-audio"
+        src="music/your_song.mp3"
+        preload="auto"
+        aria-label="Romantic birthday music"
+      ></audio>
+    </section>
+
+    <main>
+      <section>
+        <h2>Our Precious Memories</h2>
+        <article class="framed-gallery">
+          <div class="gallery-block childhood">
+            <h3>Childhood Memories</h3>
+            <div class="gallery-images">
+              <img src="photos/child1.jpeg" alt="Childhood Photo 1" />
+              <img src="photos/child2.jpeg" alt="Childhood Photo 2" />
+              <img src="photos/child3.jpeg" alt="Childhood Photo 3" />
+            </div>
+          </div>
+          <div class="gallery-block couple">
+            <h3>Our Love Story</h3>
+            <div class="gallery-images">
+              <img src="photos/photo1.jpeg" alt="Couple Photo 1" />
+              <img src="photos/photo2.jpeg" alt="Couple Photo 2" />
+              <img src="photos/photo3.jpeg" alt="Couple Photo 3" />
+              <img src="photos/photo4.jpeg" alt="Couple Photo 4" />
+              <img src="photos/photo5.jpeg" alt="Couple Photo 5" />
+              <img src="photos/photo6.jpeg" alt="Couple Photo 6" />
+              <img src="photos/photo7.jpeg" alt="Couple Photo 7" />
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        You're the sunshine in my days, the moonlight in my nights.<br>
+        May this birthday be the start of an amazing chapter filled with love, happiness, and endless laughter.<br>
+        I love you forever, Priyakshi (Shonaaa). Happy Birthday! 🎂💖
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
